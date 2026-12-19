@@ -1,6 +1,6 @@
 # Sistem Sarpras
 
-Implementasi FR-10.1 (Menetapkan Teknisi) untuk laporan kendala fasilitas. Express menyajikan build React dan API melalui satu port host. Validation service menjalankan pemeriksaan kapasitas dan konflik melalui kontrak internal Express. MySQL menyimpan laporan, penugasan, riwayat, dan notifikasi; data berada di volume Compose.
+Implementasi Requirement FR-10.1 (Menetapkan Teknisi) untuk laporan kendala fasilitas.
 
 ## Identitas tugas
 
